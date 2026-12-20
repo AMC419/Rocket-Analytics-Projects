@@ -29,6 +29,6 @@ A collection of independent projects that I've worked on for my X account, Rocke
 
 ***MAC Basketball Rating Distribution Comparison***
 
-- Generates a parallel boxplot chart that examines the difference in rating distributions of MAC men's and women's basketball teams via live data from Kenpom, Bart Torvik, EvanMiya, Haslametrics, Massey, ESPN BPI, and ShootyHoops.
+- Generates a parallel boxplot chart that examines the difference in rating distributions of MAC men's and women's basketball teams via live data from Kenpom, Bart Torvik, EvanMiya, Haslametrics, Massey, ESPN BPI, ShootyHoops, Talisman Red, and Omni Rankings.
   - Languages: Python.
   - Libraries and Tools: matplotlib, numpy, pandas, playwright, and standard libraries (argpause, os, re, sys, datetime, io).
