@@ -49,7 +49,7 @@ Season releases can lag behind recent games. For those, set `SOURCE = "live"`:
 
 ## Configuration
 
-All settings are constants at the top of `shot_chart_3d.py`.
+All settings are constants at the top of `CBB 3D Animated Shot Chart.py`.
 
 | Setting | Description |
 |---|---|
